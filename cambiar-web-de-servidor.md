@@ -7,3 +7,14 @@ Le llamaremos **site**
 
 ![](http://grabilla.com/06505-1606b8f9-6605-4428-b96a-07cf7110e371.png)  
 
+Descomprimirla en nuestro escritorio.  
+
+###3.- Copiamos nuestro site a la carpeta donde está descomprimido el Master PW.  
+Eliminamos los otros site que contiene la carpeta Master PW para evitar conflictos.  
+
+###4.- Lo volvemos a comprimir y lo subimos al Servidor.  
+
+Para ello:  
+
+- 
+
