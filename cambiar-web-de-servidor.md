@@ -16,5 +16,7 @@ Eliminamos los otros site que contiene la carpeta Master PW para evitar conflict
 
 Para ello:  
 
-- 
+- Instalar la copia de master.zip  
+$ sudo ./creaPW.sh miweb dbpass https://aws-eu...../master.zip  
+
 
